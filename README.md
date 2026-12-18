@@ -256,14 +256,49 @@ seaborn 0.13. Toutes les graines aléatoires sont fixées (`random_state=42`) : 
 ## 📁 Structure du projet
 
 ```
-.
-├── dataset.csv                              # 4 000 dossiers synthétiques (17 colonnes)
-├── generate_dataset.py                      # générateur reproductible (graine 42)
-├── intelligent-insured-identification.ipynb # notebook complet et exécuté (analyse + modèles)
-├── model.pkl                                # pipeline entraîné + seuil + métadonnées (compressé)
-├── figures/                                 # 18 visualisations exportées
+intelligent-insured-identification/
+├── .gitattributes
+├── LICENSE
 ├── README.md
-└── LICENSE
+├── data/
+│   ├── dataset.csv
+│   └── generate_dataset.py
+├── figures/
+│   ├── 01_repartition_cible.png
+│   ├── 02_valeurs_manquantes.png
+│   ├── 03_motifs_manquants.png
+│   ├── 04_presence_par_classe.png
+│   ├── 05_taux_par_categorie.png
+│   ├── 06_etat_nir.png
+│   ├── 07_age.png
+│   ├── 08_completude_score.png
+│   ├── 09_correlations.png
+│   ├── 10_carte_decision.png
+│   ├── 11_comparaison_cv.png
+│   ├── 12_roc_pr.png
+│   ├── 13_seuil.png
+│   ├── 14_confusion.png
+│   ├── 15_calibration.png
+│   ├── 16_importances.png
+│   ├── 17_gains_cumules.png
+│   └── 18_apprentissage.png
+├── intelligent-insured-identification.ipynb
+├── model/
+│   └── model.pkl
+└── old/
+    ├── .gitattributes
+    ├── LICENSE
+    ├── README.md
+    ├── data/
+    │   └── dataset.csv
+    ├── intelligent-insured-identification.ipynb
+    ├── intelligent-insured-identification.pdf
+    ├── model/
+    │   └── model.pkl
+    └── streamlit/
+        ├── app.py
+        └── requirements.txt
+
 ```
 
 `model.pkl` contient un dictionnaire :
